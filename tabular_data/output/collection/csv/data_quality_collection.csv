@@ -108,10 +108,10 @@
 01_records,location,settlement,11185,100.00%
 01_records,location,institution,9529,85.19%
 01_records,location,repository,11185,100.00%
-01_records,availability,availability statement,1736,15.52%
+01_records,availability,availability statement,1735,15.51%
 01_records,surrogates,full digital facsimile(s),11185,100.00%
-01_records,surrogates,full digital facsimile URI(s),1825,16.32%
-01_records,surrogates,full iiif manifest,1756,15.70%
+01_records,surrogates,full digital facsimile URI(s),1826,16.33%
+01_records,surrogates,full iiif manifest,1757,15.71%
 01_records,surrogates,partial digital facsimile(s),11185,100.00%
 01_records,surrogates,partial digital facsimile URI(s),1921,17.17%
 01_records,surrogates,partial iiif manifest,1913,17.10%
@@ -325,8 +325,8 @@
 05_contents,paratext,rubric note(s),541,0.95%
 05_contents,paratext,final rubric(s),2531,4.45%
 05_contents,paratext,final rubric note(s),105,0.18%
-05_contents,bibliography,note(s),31986,56.18%
-05_contents,bibliography,bibl,7834,13.76%
+05_contents,bibliography,note(s),31985,56.18%
+05_contents,bibliography,bibl,7835,13.76%
 05_contents,bibliography,repertory/ies,1910,3.35%
 05_contents,bibliography,edition(s),105,0.18%
 05_contents,bibliography,commented on,729,1.28%
@@ -423,7 +423,7 @@
 08_origins,orig date,when,1383,8.61%
 08_origins,orig date,not before,14473,90.12%
 08_origins,orig date,not after,14466,90.07%
-08_origins,orig date,certainty,1086,6.76%
+08_origins,orig date,certainty,1085,6.76%
 08_origins,orig date,calendar,14499,90.28%
 08_origins,orig place,place,10999,68.49%
 08_origins,orig place,country,10884,67.77%
