@@ -1,21 +1,21 @@
 ﻿data quality: file,data quality: section,data quality: heading,data quality: count,data quality: percentage
-00_overview,metadata,file URL,16060,100.00%
-00_overview,metadata,collection,16060,100.00%
-00_overview,metadata,ms ID,16060,100.00%
-00_overview,metadata,shelfmark,16060,100.00%
-00_overview,metadata,ms type,16060,100.00%
+00_overview,metadata,file URL,16061,100.00%
+00_overview,metadata,collection,16061,100.00%
+00_overview,metadata,ms ID,16061,100.00%
+00_overview,metadata,shelfmark,16061,100.00%
+00_overview,metadata,ms type,16061,100.00%
 00_overview,metadata,part name,4060,25.28%
-00_overview,metadata,part ID,16038,99.86%
-00_overview,origin,not before,14264,88.82%
-00_overview,origin,not after,14257,88.77%
-00_overview,origin,country,10694,66.59%
+00_overview,metadata,part ID,16039,99.86%
+00_overview,origin,not before,14265,88.82%
+00_overview,origin,not after,14258,88.77%
+00_overview,origin,country,10695,66.59%
 00_overview,origin,region,922,5.74%
 00_overview,origin,settlement,2372,14.77%
 00_overview,origin,org,419,2.61%
-00_overview,provenance,overview,7968,49.61%
-00_overview,provenance,former owner name(s),6595,41.06%
+00_overview,provenance,overview,7969,49.62%
+00_overview,provenance,former owner name(s),6596,41.07%
 00_overview,provenance,named place(s),147,0.92%
-00_overview,acquisition,overview,6079,37.85%
+00_overview,acquisition,overview,6080,37.86%
 00_overview,acquisition,not before,5608,34.92%
 00_overview,acquisition,not after,5694,35.45%
 00_overview,acquisition,former owner name(s),140,0.87%
@@ -23,19 +23,19 @@
 00_overview,secundo folio,transcription(s),1535,9.56%
 00_overview,secundo folio,locus,383,2.38%
 00_overview,secundo folio,note(s),80,0.50%
-00_overview,contents,lang(s),3652,22.74%
-00_overview,contents,lang code(s),15563,96.91%
-00_overview,contents,n items and parts,14632,91.11%
-00_overview,contents,title(s),13998,87.16%
-00_overview,contents,standard title(s),13268,82.62%
-00_overview,contents,subject(s),13228,82.37%
-00_overview,contents,author(s) referenced,7580,47.20%
+00_overview,contents,lang(s),3653,22.74%
+00_overview,contents,lang code(s),15564,96.91%
+00_overview,contents,n items and parts,14633,91.11%
+00_overview,contents,title(s),13999,87.16%
+00_overview,contents,standard title(s),13269,82.62%
+00_overview,contents,subject(s),13229,82.37%
+00_overview,contents,author(s) referenced,7579,47.19%
 00_overview,music,notation,520,3.24%
-00_overview,decoration,overview,6963,43.36%
+00_overview,decoration,overview,6963,43.35%
 00_overview,decoration,type(s),5883,36.63%
-00_overview,codicology,form,14851,92.47%
+00_overview,codicology,form,14852,92.47%
 00_overview,codicology,condition,523,3.26%
-00_overview,codicology,support,14847,92.45%
+00_overview,codicology,support,14848,92.45%
 00_overview,codicology,disposition,302,1.88%
 00_overview,codicology,watermark,240,1.49%
 00_overview,codicology,extent,4632,28.84%
@@ -47,118 +47,118 @@
 00_overview,codicology,structures,507,3.16%
 00_overview,codicology,catchwords,668,4.16%
 00_overview,codicology,signatures,514,3.20%
-00_overview,codicology,foliation,1157,7.20%
+00_overview,codicology,foliation,1158,7.21%
 00_overview,palaeography,hands,507,3.16%
 00_overview,palaeography,script,1877,11.69%
 00_overview,palaeography,main script,1876,11.68%
 00_overview,palaeography,execution,200,1.25%
 00_overview,palaeography,medium,3,0.02%
-00_overview,binding,overview,3558,22.15%
+00_overview,binding,overview,3559,22.16%
 00_overview,binding,contemporary,415,2.58%
-00_overview,binding,not before,3081,19.18%
-00_overview,binding,not after,3046,18.97%
+00_overview,binding,not before,3082,19.19%
+00_overview,binding,not after,3047,18.97%
 00_overview,binding,certainty,8,0.05%
-00_overview,binding,max height,1582,9.85%
-00_overview,binding,min height,1582,9.85%
-00_overview,binding,max width,1580,9.84%
-00_overview,binding,min width,1580,9.84%
+00_overview,binding,max height,1583,9.86%
+00_overview,binding,min height,1583,9.86%
+00_overview,binding,max width,1581,9.84%
+00_overview,binding,min width,1581,9.84%
 00_overview,binding,max depth,291,1.81%
 00_overview,binding,min depth,291,1.81%
-00_overview,binding,unit,1582,9.85%
-00_overview,binding,converted,1582,9.85%
-00_overview,leaves,max height,4475,27.86%
-00_overview,leaves,min height,4475,27.86%
-00_overview,leaves,max width,4479,27.89%
-00_overview,leaves,min width,4479,27.89%
-00_overview,leaves,unit,4494,27.98%
+00_overview,binding,unit,1583,9.86%
+00_overview,binding,converted,1583,9.86%
+00_overview,leaves,max height,4476,27.87%
+00_overview,leaves,min height,4476,27.87%
+00_overview,leaves,max width,4480,27.89%
+00_overview,leaves,min width,4480,27.89%
+00_overview,leaves,unit,4495,27.99%
 00_overview,text block,max cols,4484,27.92%
 00_overview,text block,min cols,4484,27.92%
 00_overview,text block,max height,4028,25.08%
-00_overview,text block,min height,4032,25.11%
-00_overview,text block,max width,4048,25.21%
+00_overview,text block,min height,4032,25.10%
+00_overview,text block,max width,4048,25.20%
 00_overview,text block,min width,4052,25.23%
 00_overview,text block,unit,4094,25.49%
 00_overview,text block,max lines,4234,26.36%
 00_overview,text block,min lines,4234,26.36%
 00_overview,text block,medium,999,6.22%
 00_overview,text block,top line,153,0.95%
-01_records,metadata,record UID,11185,100.00%
-01_records,metadata,file URL,11185,100.00%
-01_records,metadata,collection,11185,100.00%
-01_records,metadata,ms ID,11185,100.00%
-01_records,metadata,shelfmark,11185,100.00%
-01_records,metadata,ms type,11185,100.00%
-01_records,metadata,part name,1175,10.51%
-01_records,metadata,part ID,11184,99.99%
-01_records,metadata,crArk,11184,99.99%
-01_records,metadata,ieArk,11185,100.00%
-01_records,metadata,SCN,9055,80.96%
+01_records,metadata,record UID,11186,100.00%
+01_records,metadata,file URL,11186,100.00%
+01_records,metadata,collection,11186,100.00%
+01_records,metadata,ms ID,11186,100.00%
+01_records,metadata,shelfmark,11186,100.00%
+01_records,metadata,ms type,11186,100.00%
+01_records,metadata,part name,1175,10.50%
+01_records,metadata,part ID,11185,99.99%
+01_records,metadata,crArk,11185,99.99%
+01_records,metadata,ieArk,11186,100.00%
+01_records,metadata,SCN,9056,80.96%
 01_records,metadata,TM,713,6.37%
 01_records,metadata,PR,507,4.53%
-01_records,metadata,diktyon,121,1.08%
-01_records,record,history,11131,99.52%
-01_records,record,source,9152,81.82%
-01_records,record,most recent change,11174,99.90%
-01_records,record,quarto cat,11185,100.00%
-01_records,record,summary,11185,100.00%
-01_records,record,updated,7757,69.35%
-01_records,publisher,institution,11184,99.99%
-01_records,publisher,unit,11184,99.99%
-01_records,publisher,department,11184,99.99%
-01_records,location,settlement,11185,100.00%
-01_records,location,institution,9529,85.19%
-01_records,location,repository,11185,100.00%
-01_records,availability,availability statement,1735,15.51%
-01_records,surrogates,full digital facsimile(s),11185,100.00%
-01_records,surrogates,full digital facsimile URI(s),1826,16.33%
-01_records,surrogates,full iiif manifest,1757,15.71%
-01_records,surrogates,partial digital facsimile(s),11185,100.00%
+01_records,metadata,diktyon,122,1.09%
+01_records,record,history,11132,99.52%
+01_records,record,source,9153,81.83%
+01_records,record,most recent change,11175,99.90%
+01_records,record,quarto cat,11186,100.00%
+01_records,record,summary,11186,100.00%
+01_records,record,updated,7758,69.35%
+01_records,publisher,institution,11185,99.99%
+01_records,publisher,unit,11185,99.99%
+01_records,publisher,department,11185,99.99%
+01_records,location,settlement,11186,100.00%
+01_records,location,institution,9530,85.20%
+01_records,location,repository,11186,100.00%
+01_records,availability,availability statement,1738,15.54%
+01_records,surrogates,full digital facsimile(s),11186,100.00%
+01_records,surrogates,full digital facsimile URI(s),1829,16.35%
+01_records,surrogates,full iiif manifest,1760,15.73%
+01_records,surrogates,partial digital facsimile(s),11186,100.00%
 01_records,surrogates,partial digital facsimile URI(s),1921,17.17%
 01_records,surrogates,partial iiif manifest,1913,17.10%
 01_records,printed resources,bibliography,2696,24.10%
 01_records,printed resources,URI(s),359,3.21%
 01_records,printed resources,ID(s),5,0.04%
 01_records,online resources,JONAS URI,368,3.29%
-01_records,online resources,bibliography,3370,30.13%
-01_records,online resources,URI(s),3368,30.11%
-02_binding,metadata,binding UID,4525,100.00%
-02_binding,metadata,file URL,4525,100.00%
-02_binding,metadata,collection,4525,100.00%
-02_binding,metadata,ms ID,4525,100.00%
-02_binding,metadata,shelfmark,4525,100.00%
-02_binding,metadata,part ID,4525,100.00%
-02_binding,overview,binding,4516,99.80%
+01_records,online resources,bibliography,3371,30.14%
+01_records,online resources,URI(s),3369,30.12%
+02_binding,metadata,binding UID,4526,100.00%
+02_binding,metadata,file URL,4526,100.00%
+02_binding,metadata,collection,4526,100.00%
+02_binding,metadata,ms ID,4526,100.00%
+02_binding,metadata,shelfmark,4526,100.00%
+02_binding,metadata,part ID,4526,100.00%
+02_binding,overview,binding,4517,99.80%
 02_binding,overview,condition,13,0.29%
 02_binding,overview,decoration,36,0.80%
 02_binding,date,contemporary,415,9.17%
-02_binding,date,when,170,3.76%
-02_binding,date,not before,3165,69.94%
-02_binding,date,not after,3136,69.30%
+02_binding,date,when,169,3.73%
+02_binding,date,not before,3166,69.95%
+02_binding,date,not after,3137,69.31%
 02_binding,date,certainty,8,0.18%
 02_binding,date,calendar,585,12.93%
-02_binding,dimensions,height,1631,36.04%
-02_binding,dimensions,height max,1631,36.04%
-02_binding,dimensions,height min,1631,36.04%
-02_binding,dimensions,width,1629,36.00%
-02_binding,dimensions,width max,1629,36.00%
-02_binding,dimensions,width min,1629,36.00%
+02_binding,dimensions,height,1632,36.06%
+02_binding,dimensions,height max,1632,36.06%
+02_binding,dimensions,height min,1632,36.06%
+02_binding,dimensions,width,1630,36.01%
+02_binding,dimensions,width max,1630,36.01%
+02_binding,dimensions,width min,1630,36.01%
 02_binding,dimensions,depth,339,7.49%
 02_binding,dimensions,depth max,339,7.49%
 02_binding,dimensions,depth min,339,7.49%
-02_binding,dimensions,unit,1631,36.04%
-02_binding,dimensions,converted,1631,36.04%
-03_measurements,metadata,measurement UID,7520,100.00%
-03_measurements,metadata,file URL,7520,100.00%
-03_measurements,metadata,collection,7520,100.00%
-03_measurements,metadata,ms ID,7520,100.00%
-03_measurements,metadata,shelfmark,7520,100.00%
-03_measurements,metadata,ms type,7520,100.00%
-03_measurements,metadata,part name,2118,28.16%
-03_measurements,metadata,part ID,7501,99.75%
-03_measurements,extent,extent,5030,66.89%
-03_measurements,extent,n folios,4971,66.10%
+02_binding,dimensions,unit,1632,36.06%
+02_binding,dimensions,converted,1632,36.06%
+03_measurements,metadata,measurement UID,7522,100.00%
+03_measurements,metadata,file URL,7522,100.00%
+03_measurements,metadata,collection,7522,100.00%
+03_measurements,metadata,ms ID,7522,100.00%
+03_measurements,metadata,shelfmark,7522,100.00%
+03_measurements,metadata,ms type,7522,100.00%
+03_measurements,metadata,part name,2119,28.17%
+03_measurements,metadata,part ID,7503,99.75%
+03_measurements,extent,extent,5030,66.87%
+03_measurements,extent,n folios,4971,66.09%
 03_measurements,extent,n endleaves,421,5.60%
-03_measurements,extent,n later endleaves,3292,43.78%
+03_measurements,extent,n later endleaves,3292,43.76%
 03_measurements,rolls,height,32,0.43%
 03_measurements,rolls,height max,32,0.43%
 03_measurements,rolls,height min,32,0.43%
@@ -174,19 +174,19 @@
 03_measurements,fragments,width max,107,1.42%
 03_measurements,fragments,width min,107,1.42%
 03_measurements,fragments,unit,107,1.42%
-03_measurements,leaves,height,4194,55.77%
-03_measurements,leaves,height max,4194,55.77%
-03_measurements,leaves,height min,4194,55.77%
-03_measurements,leaves,width,4199,55.84%
-03_measurements,leaves,width max,4199,55.84%
-03_measurements,leaves,width min,4199,55.84%
+03_measurements,leaves,height,4195,55.77%
+03_measurements,leaves,height max,4195,55.77%
+03_measurements,leaves,height min,4195,55.77%
+03_measurements,leaves,width,4200,55.84%
+03_measurements,leaves,width max,4200,55.84%
+03_measurements,leaves,width min,4200,55.84%
 03_measurements,leaves,depth,7,0.09%
 03_measurements,leaves,depth max,7,0.09%
 03_measurements,leaves,depth min,7,0.09%
-03_measurements,leaves,unit,4214,56.04%
-03_measurements,columns,n,4659,61.95%
-03_measurements,columns,n max,4659,61.95%
-03_measurements,columns,n min,4659,61.95%
+03_measurements,leaves,unit,4215,56.04%
+03_measurements,columns,n,4659,61.94%
+03_measurements,columns,n max,4659,61.94%
+03_measurements,columns,n min,4659,61.94%
 03_measurements,columns,height,464,6.17%
 03_measurements,columns,height max,464,6.17%
 03_measurements,columns,height min,464,6.17%
@@ -198,37 +198,37 @@
 03_measurements,intercolumn,width max,162,2.15%
 03_measurements,intercolumn,width min,162,2.15%
 03_measurements,intercolumn,unit,162,2.15%
-03_measurements,written area,n,4032,53.62%
-03_measurements,written area,n max,4032,53.62%
-03_measurements,written area,n min,4032,53.62%
-03_measurements,written area,height,2666,35.45%
-03_measurements,written area,height max,2666,35.45%
-03_measurements,written area,height min,2666,35.45%
-03_measurements,written area,width,2709,36.02%
-03_measurements,written area,width max,2709,36.02%
-03_measurements,written area,width min,2709,36.02%
-03_measurements,written area,unit,2722,36.20%
+03_measurements,written area,n,4032,53.60%
+03_measurements,written area,n max,4032,53.60%
+03_measurements,written area,n min,4032,53.60%
+03_measurements,written area,height,2666,35.44%
+03_measurements,written area,height max,2666,35.44%
+03_measurements,written area,height min,2666,35.44%
+03_measurements,written area,width,2709,36.01%
+03_measurements,written area,width max,2709,36.01%
+03_measurements,written area,width min,2709,36.01%
+03_measurements,written area,unit,2722,36.19%
 03_measurements,ruling,n,558,7.42%
 03_measurements,ruling,n max,558,7.42%
 03_measurements,ruling,n min,558,7.42%
 03_measurements,ruling,height,1108,14.73%
 03_measurements,ruling,height max,1108,14.73%
 03_measurements,ruling,height min,1108,14.73%
-03_measurements,ruling,width,1112,14.79%
-03_measurements,ruling,width max,1112,14.79%
-03_measurements,ruling,width min,1112,14.79%
-03_measurements,ruling,unit,1118,14.87%
+03_measurements,ruling,width,1112,14.78%
+03_measurements,ruling,width max,1112,14.78%
+03_measurements,ruling,width min,1112,14.78%
+03_measurements,ruling,unit,1118,14.86%
 03_measurements,ruling,medium,982,13.06%
 03_measurements,ruling,top line,162,2.15%
-04_hands,metadata,hand UID,4224,100.00%
-04_hands,metadata,file URL,4224,100.00%
-04_hands,metadata,collection,4224,100.00%
-04_hands,metadata,ms ID,4224,100.00%
-04_hands,metadata,shelfmark,4224,100.00%
-04_hands,metadata,ms type,4224,100.00%
-04_hands,metadata,part name,958,22.68%
-04_hands,metadata,part ID,4203,99.50%
-04_hands,overview,hands,4222,99.95%
+04_hands,metadata,hand UID,4225,100.00%
+04_hands,metadata,file URL,4225,100.00%
+04_hands,metadata,collection,4225,100.00%
+04_hands,metadata,ms ID,4225,100.00%
+04_hands,metadata,shelfmark,4225,100.00%
+04_hands,metadata,ms type,4225,100.00%
+04_hands,metadata,part name,958,22.67%
+04_hands,metadata,part ID,4204,99.50%
+04_hands,overview,hands,4223,99.95%
 04_hands,overview,total hands,569,13.47%
 04_hands,person,scribe ref,10,0.24%
 04_hands,person,hand ID,62,1.47%
@@ -239,13 +239,13 @@
 04_hands,locus,locus,116,2.75%
 04_hands,locus,from,111,2.63%
 04_hands,locus,to,111,2.63%
-04_hands,date,date,203,4.81%
+04_hands,date,date,203,4.80%
 04_hands,date,when,1,0.02%
-04_hands,date,not before,203,4.81%
+04_hands,date,not before,203,4.80%
 04_hands,date,not after,202,4.78%
 04_hands,date,certainty,0,0.00%
 04_hands,date,calendar,201,4.76%
-04_hands,palaeography,script,2152,50.95%
+04_hands,palaeography,script,2152,50.93%
 04_hands,palaeography,execution,207,4.90%
 04_hands,palaeography,medium,8,0.19%
 04_hands,palaeography,terms,390,9.23%
@@ -258,78 +258,78 @@
 04_hands,palaeography,punctuation,4,0.09%
 04_hands,palaeography,nota,1,0.02%
 04_hands,palaeography,language,1,0.02%
-05_contents,metadata,item UID,56931,100.00%
-05_contents,metadata,item ID,28320,49.74%
-05_contents,metadata,item n,33969,59.67%
-05_contents,metadata,file URL,56931,100.00%
-05_contents,metadata,ms ID,56931,100.00%
-05_contents,metadata,shelfmark,56931,100.00%
-05_contents,metadata,collection,56931,100.00%
-05_contents,metadata,ms type,56931,100.00%
-05_contents,metadata,part name,13510,23.73%
-05_contents,metadata,part ID,56737,99.66%
-05_contents,metadata,nest level,56931,100.00%
-05_contents,locus,locus,35571,62.48%
-05_contents,locus,from,32772,57.56%
-05_contents,locus,to,31255,54.90%
-05_contents,locus,inferred,31226,54.85%
-05_contents,length,est fols,31084,54.60%
-05_contents,length,est cols,21355,37.51%
-05_contents,length,est lines,17768,31.21%
-05_contents,length,est % of ms,28618,50.27%
-05_contents,length,est % of part,22781,40.02%
-05_contents,work,title,37209,65.36%
-05_contents,work,title type,14235,25.00%
-05_contents,work,work ID,28258,49.64%
-05_contents,work,standard title(s),28258,49.64%
+05_contents,metadata,item UID,56945,100.00%
+05_contents,metadata,item ID,28321,49.73%
+05_contents,metadata,item n,33980,59.67%
+05_contents,metadata,file URL,56945,100.00%
+05_contents,metadata,ms ID,56945,100.00%
+05_contents,metadata,shelfmark,56945,100.00%
+05_contents,metadata,collection,56945,100.00%
+05_contents,metadata,ms type,56945,100.00%
+05_contents,metadata,part name,13511,23.73%
+05_contents,metadata,part ID,56751,99.66%
+05_contents,metadata,nest level,56945,100.00%
+05_contents,locus,locus,35585,62.49%
+05_contents,locus,from,32775,57.56%
+05_contents,locus,to,31258,54.89%
+05_contents,locus,inferred,31229,54.84%
+05_contents,length,est fols,31087,54.59%
+05_contents,length,est cols,21355,37.50%
+05_contents,length,est lines,17768,31.20%
+05_contents,length,est % of ms,28618,50.26%
+05_contents,length,est % of part,22781,40.01%
+05_contents,work,title,37222,65.36%
+05_contents,work,title type,14247,25.02%
+05_contents,work,work ID,28259,49.63%
+05_contents,work,standard title(s),28259,49.63%
 05_contents,work,class(es),6502,11.42%
-05_contents,work,associated subject(s),28127,49.41%
-05_contents,work,subject URI(s),28127,49.41%
-05_contents,work,theology,28258,49.64%
-05_contents,work,documents,28258,49.64%
-05_contents,work,bible,28258,49.64%
-05_contents,work,literature,28258,49.64%
-05_contents,work,science,28258,49.64%
-05_contents,work,liturgy,28258,49.64%
-05_contents,work,history,28258,49.64%
-05_contents,work,law,28258,49.64%
-05_contents,work,philosophy,28258,49.64%
-05_contents,work,hagiography,28258,49.64%
-05_contents,work,medicine,28258,49.64%
-05_contents,work,christian literature,28258,49.64%
-05_contents,work,sermons,28258,49.64%
-05_contents,work,classical literature,28258,49.64%
-05_contents,work,monasticism and religious orders,28258,49.64%
-05_contents,work,grammar,28258,49.64%
-05_contents,work,clergy,28258,49.64%
-05_contents,work,rhetoric,28258,49.64%
-05_contents,work,geography,28258,49.64%
-05_contents,work,natural history,28258,49.64%
-05_contents,work,politics and government,28258,49.64%
-05_contents,work,music,28258,49.64%
-05_contents,work,indexes,28258,49.64%
-05_contents,work,conduct,28258,49.64%
-05_contents,work,heraldry,28258,49.64%
-05_contents,work,magic,28258,49.64%
-05_contents,work,bibliography,28258,49.64%
-05_contents,work,recreation,28258,49.64%
-05_contents,author,name(s),17071,29.99%
-05_contents,author,standard name(s),16792,29.50%
-05_contents,author,ID(s),17157,30.14%
-05_contents,language,text lang(s),20465,35.95%
-05_contents,language,main,50797,89.23%
+05_contents,work,associated subject(s),28128,49.40%
+05_contents,work,subject URI(s),28128,49.40%
+05_contents,work,theology,28259,49.63%
+05_contents,work,documents,28259,49.63%
+05_contents,work,bible,28259,49.63%
+05_contents,work,literature,28259,49.63%
+05_contents,work,science,28259,49.63%
+05_contents,work,liturgy,28259,49.63%
+05_contents,work,history,28259,49.63%
+05_contents,work,law,28259,49.63%
+05_contents,work,philosophy,28259,49.63%
+05_contents,work,hagiography,28259,49.63%
+05_contents,work,medicine,28259,49.63%
+05_contents,work,christian literature,28259,49.63%
+05_contents,work,sermons,28259,49.63%
+05_contents,work,classical literature,28259,49.63%
+05_contents,work,monasticism and religious orders,28259,49.63%
+05_contents,work,grammar,28259,49.63%
+05_contents,work,clergy,28259,49.63%
+05_contents,work,rhetoric,28259,49.63%
+05_contents,work,geography,28259,49.63%
+05_contents,work,natural history,28259,49.63%
+05_contents,work,politics and government,28259,49.63%
+05_contents,work,music,28259,49.63%
+05_contents,work,indexes,28259,49.63%
+05_contents,work,conduct,28259,49.63%
+05_contents,work,heraldry,28259,49.63%
+05_contents,work,magic,28259,49.63%
+05_contents,work,bibliography,28259,49.63%
+05_contents,work,recreation,28259,49.63%
+05_contents,author,name(s),17070,29.98%
+05_contents,author,standard name(s),16791,29.49%
+05_contents,author,ID(s),17156,30.13%
+05_contents,language,text lang(s),20466,35.94%
+05_contents,language,main,50811,89.23%
 05_contents,language,other,1258,2.21%
-05_contents,paratext,incipit,18953,33.29%
-05_contents,paratext,explicit,10654,18.71%
-05_contents,paratext,rubric(s),12045,21.16%
+05_contents,paratext,incipit,18958,33.29%
+05_contents,paratext,explicit,10658,18.72%
+05_contents,paratext,rubric(s),12046,21.15%
 05_contents,paratext,rubric note(s),541,0.95%
-05_contents,paratext,final rubric(s),2531,4.45%
+05_contents,paratext,final rubric(s),2532,4.45%
 05_contents,paratext,final rubric note(s),105,0.18%
-05_contents,bibliography,note(s),31985,56.18%
-05_contents,bibliography,bibl,7835,13.76%
+05_contents,bibliography,note(s),31992,56.18%
+05_contents,bibliography,bibl,7838,13.76%
 05_contents,bibliography,repertory/ies,1910,3.35%
 05_contents,bibliography,edition(s),105,0.18%
-05_contents,bibliography,commented on,729,1.28%
+05_contents,bibliography,commented on,728,1.28%
 05_contents,bibliography,related,123,0.22%
 05_contents,bibliography,commentary/ies,29,0.05%
 05_contents,bibliography,bible,311,0.55%
@@ -406,30 +406,30 @@
 07_decoration,bibliography,bibl(s),187,1.16%
 07_decoration,bibliography,ref(s),1617,10.00%
 07_decoration,bibliography,ref URI(s),1616,10.00%
-08_origins,metadata,origin UID,16060,100.00%
-08_origins,metadata,file URL,16060,100.00%
-08_origins,metadata,collection,16060,100.00%
-08_origins,metadata,ms ID,16060,100.00%
-08_origins,metadata,shelfmark,16060,100.00%
-08_origins,metadata,ms type,16060,100.00%
+08_origins,metadata,origin UID,16061,100.00%
+08_origins,metadata,file URL,16061,100.00%
+08_origins,metadata,collection,16061,100.00%
+08_origins,metadata,ms ID,16061,100.00%
+08_origins,metadata,shelfmark,16061,100.00%
+08_origins,metadata,ms type,16061,100.00%
 08_origins,metadata,part name,4060,25.28%
-08_origins,metadata,part ID,16038,99.86%
-08_origins,overview,origin,14538,90.52%
+08_origins,metadata,part ID,16039,99.86%
+08_origins,overview,origin,14539,90.52%
 08_origins,overview,additions,121,0.75%
 08_origins,locus,locus,5,0.03%
 08_origins,locus,from,5,0.03%
 08_origins,locus,to,5,0.03%
-08_origins,orig date,date,14499,90.28%
+08_origins,orig date,date,14500,90.28%
 08_origins,orig date,when,1383,8.61%
-08_origins,orig date,not before,14473,90.12%
-08_origins,orig date,not after,14466,90.07%
+08_origins,orig date,not before,14474,90.12%
+08_origins,orig date,not after,14467,90.08%
 08_origins,orig date,certainty,1085,6.76%
-08_origins,orig date,calendar,14499,90.28%
-08_origins,orig place,place,10999,68.49%
-08_origins,orig place,country,10884,67.77%
-08_origins,orig place,country ID,10884,67.77%
-08_origins,orig place,country lat,9462,58.92%
-08_origins,orig place,country long,9462,58.92%
+08_origins,orig date,calendar,14500,90.28%
+08_origins,orig place,place,11000,68.49%
+08_origins,orig place,country,10885,67.77%
+08_origins,orig place,country ID,10885,67.77%
+08_origins,orig place,country lat,9463,58.92%
+08_origins,orig place,country long,9463,58.92%
 08_origins,orig place,region,926,5.77%
 08_origins,orig place,region ID,103,0.64%
 08_origins,orig place,region lat,99,0.62%
@@ -495,19 +495,19 @@
 09_additions,bibliography,title(s),52,9.14%
 09_additions,bibliography,ref(s),12,2.11%
 09_additions,bibliography,ref URI(s),12,2.11%
-10_provenance_acquisition,metadata,history UID,23813,100.00%
-10_provenance_acquisition,metadata,file URL,23813,100.00%
-10_provenance_acquisition,metadata,collection,23813,100.00%
-10_provenance_acquisition,metadata,ms ID,23813,100.00%
-10_provenance_acquisition,metadata,shelfmark,23813,100.00%
-10_provenance_acquisition,metadata,ms type,23813,100.00%
-10_provenance_acquisition,metadata,part name,3157,13.26%
-10_provenance_acquisition,metadata,part ID,23807,99.97%
-10_provenance_acquisition,overview,history,23778,99.85%
+10_provenance_acquisition,metadata,history UID,23818,100.00%
+10_provenance_acquisition,metadata,file URL,23818,100.00%
+10_provenance_acquisition,metadata,collection,23818,100.00%
+10_provenance_acquisition,metadata,ms ID,23818,100.00%
+10_provenance_acquisition,metadata,shelfmark,23818,100.00%
+10_provenance_acquisition,metadata,ms type,23818,100.00%
+10_provenance_acquisition,metadata,part name,3157,13.25%
+10_provenance_acquisition,metadata,part ID,23812,99.97%
+10_provenance_acquisition,overview,history,23783,99.85%
 10_provenance_acquisition,overview,type,1255,5.27%
 10_provenance_acquisition,dates,when,6097,25.60%
-10_provenance_acquisition,dates,not before,10678,44.84%
-10_provenance_acquisition,dates,not after,12574,52.80%
+10_provenance_acquisition,dates,not before,10678,44.83%
+10_provenance_acquisition,dates,not after,12574,52.79%
 10_provenance_acquisition,dates,from,61,0.26%
 10_provenance_acquisition,dates,to,61,0.26%
 10_provenance_acquisition,dates,certainty,26,0.11%
@@ -526,19 +526,19 @@
 10_provenance_acquisition,people,patron ID(s),32,0.13%
 10_provenance_acquisition,people,binder name(s),6,0.03%
 10_provenance_acquisition,people,binder ID(s),5,0.02%
-10_provenance_acquisition,people,former owner name(s),9787,41.10%
-10_provenance_acquisition,people,former owner ID(s),9710,40.78%
-10_provenance_acquisition,people,donor name(s),868,3.65%
+10_provenance_acquisition,people,former owner name(s),9792,41.11%
+10_provenance_acquisition,people,former owner ID(s),9715,40.79%
+10_provenance_acquisition,people,donor name(s),868,3.64%
 10_provenance_acquisition,people,donor ID(s),866,3.64%
 10_provenance_acquisition,people,bookseller name(s),22,0.09%
 10_provenance_acquisition,people,bookseller ID(s),13,0.05%
 10_provenance_acquisition,people,other name(s),646,2.71%
 10_provenance_acquisition,people,other ID(s),628,2.64%
-10_provenance_acquisition,former owners (person),standard name(s),9710,40.78%
-10_provenance_acquisition,former owners (person),birth,6309,26.49%
-10_provenance_acquisition,former owners (person),death,8239,34.60%
-10_provenance_acquisition,former owners (person),floruit not before,1227,5.15%
-10_provenance_acquisition,former owners (person),floruit not after,1227,5.15%
+10_provenance_acquisition,former owners (person),standard name(s),9715,40.79%
+10_provenance_acquisition,former owners (person),birth,6312,26.50%
+10_provenance_acquisition,former owners (person),death,8242,34.60%
+10_provenance_acquisition,former owners (person),floruit not before,1228,5.16%
+10_provenance_acquisition,former owners (person),floruit not after,1228,5.16%
 10_provenance_acquisition,former owners (person),occupation,9,0.04%
 10_provenance_acquisition,former owners (person),sex,276,1.16%
 10_provenance_acquisition,former owners (person),nationality,17,0.07%
@@ -546,14 +546,14 @@
 10_provenance_acquisition,former owners (person),residence,335,1.41%
 10_provenance_acquisition,former owners (person),affiliation,7,0.03%
 10_provenance_acquisition,orgs,former owner name(s),2127,8.93%
-10_provenance_acquisition,orgs,former owner ID(s),2123,8.92%
+10_provenance_acquisition,orgs,former owner ID(s),2123,8.91%
 10_provenance_acquisition,orgs,patron name(s),1,0.00%
 10_provenance_acquisition,orgs,patron ID(s),1,0.00%
 10_provenance_acquisition,orgs,donor name(s),3,0.01%
 10_provenance_acquisition,orgs,donor ID(s),3,0.01%
 10_provenance_acquisition,orgs,other name(s),235,0.99%
 10_provenance_acquisition,orgs,other ID(s),232,0.97%
-10_provenance_acquisition,former owners (org),standard name(s),2123,8.92%
+10_provenance_acquisition,former owners (org),standard name(s),2123,8.91%
 10_provenance_acquisition,former owners (org),affiliation,1546,6.49%
 10_provenance_acquisition,former owners (org),latitude,364,1.53%
 10_provenance_acquisition,former owners (org),longitude,364,1.53%
